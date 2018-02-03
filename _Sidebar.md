@@ -4,8 +4,10 @@
 
 # Development
 
-[[General information]]
-
 [[Development setup]]
 
 [[Development]]
+
+[[Coding style]]
+
+[[Skins]]
