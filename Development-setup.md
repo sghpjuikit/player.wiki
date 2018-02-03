@@ -1,3 +1,9 @@
+### Environment
+- Language
+  - Java jdk-9
+  - Kotlin (latest version)
+- IDE: due to use of Kotlin, Intellij Idea is strongly recommended, although not required
+
 ### Clone with git
 `git clone https://github.com/sghpjuikit/player PlayerFX`
 
