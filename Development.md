@@ -1,7 +1,7 @@
 ### Running
 Frequently needed tasks:
-- `./gradlew run` will compile and run the application
-- `./gradlew build` will only build
+- `./gradlew run` compiles and runs the application
+- `./gradlew clean` cleans temporary files
 
 For more tasks: `./gradlew tasks`
 
