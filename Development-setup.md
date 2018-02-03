@@ -15,6 +15,6 @@ Import from external model - Gradle
 - don't worry if Gradle buildscripts (*.kts) are not recognised, that's a known issue and does not affect the build process
 
 ### Further preparations
-- To enable audio playback, a vlc installation must be placed in working dir/vlc directory. Obtain latest [here](https://www.videolan.org/vlc/)
+- To enable audio playback, VLC must be installed on your system or placed in working dir/vlc directory. Obtain latest [here](https://www.videolan.org/vlc/)
 - To use widgets written in Kotlin (which includes the the Settings!) kotlinc must be placed in working dir/kotlinc directory. Obtain latest [here](https://github.com/JetBrains/kotlin/releases) - **This can be done by gradle via `./gradlew kotlinc`**
 - To use a jdk other than your default system one, create a `gradle.properties` file at project root with the following content: `org.gradle.java.home=/path/to/jdk`
