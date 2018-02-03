@@ -4,4 +4,4 @@
 
 # Development
 
-[[Development setup (IDEA &amp; Gradle)]]
+[[Development setup]]
