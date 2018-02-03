@@ -6,3 +6,9 @@ Import Project -> Select PlayerFX directory<br>
 Import from external model - Gradle 
 - "Use auto-import"
 - disable "Create separate module per source set"
+- don't worry if Gradle buildscripts (*.kts) are not recognised, that's a known issue and does not affect the build process
+
+### Further preparations
+- To enable audio playback, a vlc installation must be placed in working dir/vlc directory. Obtain latest [here](https://www.videolan.org/vlc/)
+- To use widgets written in Kotlin (which includes the the Settings!) kotlinc must be placed in working dir/kotlinc directory. Obtain latest [here](https://github.com/JetBrains/kotlin/releases)
+- To use a jdk other than your default system one, create a `gradle.properties` file at project root with the following content: `org.gradle.java.home=/path/to/jdk`
