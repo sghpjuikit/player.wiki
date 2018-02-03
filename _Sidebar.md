@@ -1,7 +1,3 @@
-# Overview
-
-[[Home]]
-
 # Development
 
 [[Development setup]]
@@ -11,3 +7,9 @@
 [[Coding style]]
 
 [[Skins]]
+
+# Use
+
+[[FAQ]]
+
+[[Common issues]]
