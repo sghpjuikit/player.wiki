@@ -1,7 +1,5 @@
 # Development
 
-[[Development setup]]
-
 [[Development]]
 
 [[Coding style]]
